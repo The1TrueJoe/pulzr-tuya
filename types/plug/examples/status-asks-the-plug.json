@@ -1,0 +1,28 @@
+{
+  "input": {
+    "ip": {
+      "command": "plug.status",
+      "params": {},
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      }
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "pending",
+      "intents": [
+        {
+          "op": "ip.tcp",
+          "port": 6668,
+          "label": "query"
+        }
+      ]
+    }
+  }
+}

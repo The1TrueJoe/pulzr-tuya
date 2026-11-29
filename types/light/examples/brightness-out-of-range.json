@@ -1,0 +1,27 @@
+{
+  "input": {
+    "ip": {
+      "command": "light.brightness",
+      "params": {
+        "percent": 150
+      },
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      },
+      "memo": {
+        "numbering": "v2"
+      }
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "failed",
+      "reason": "invalid"
+    }
+  }
+}

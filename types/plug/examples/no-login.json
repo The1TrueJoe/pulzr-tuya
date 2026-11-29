@@ -1,0 +1,18 @@
+{
+  "input": {
+    "ip": {
+      "command": "plug.status",
+      "params": {},
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug"
+      }
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "failed",
+      "reason": "error"
+    }
+  }
+}

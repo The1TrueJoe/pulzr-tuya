@@ -1,0 +1,126 @@
+[
+  {
+    "name": "tuya.signin",
+    "title": "Sign In With Smart Life",
+    "role": "owner",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 300,
+    "params": {
+      "type": "object",
+      "required": [
+        "userCode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "userCode": {
+          "type": "string",
+          "title": "Smart Life User Code",
+          "description": "Smart Life app: Me, Settings, Account and Security, User Code",
+          "secret": true,
+          "pattern": "^[A-Za-z0-9]{4,40}$"
+        }
+      }
+    }
+  },
+  {
+    "name": "light.on",
+    "title": "Turn On",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  },
+  {
+    "name": "light.off",
+    "title": "Turn Off",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  },
+  {
+    "name": "light.status",
+    "title": "Status",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  },
+  {
+    "name": "light.brightness",
+    "title": "Brightness",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60,
+    "params": {
+      "type": "object",
+      "required": [
+        "percent"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "percent": {
+          "type": "number",
+          "title": "Brightness (%)",
+          "minimum": 1,
+          "maximum": 100
+        }
+      }
+    }
+  },
+  {
+    "name": "light.temperature",
+    "title": "White Temperature",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60,
+    "params": {
+      "type": "object",
+      "required": [
+        "percent"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "percent": {
+          "type": "number",
+          "title": "Warm to Cool (%)",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  },
+  {
+    "name": "light.colour",
+    "title": "Colour",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60,
+    "params": {
+      "type": "object",
+      "required": [
+        "hue",
+        "saturation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "hue": {
+          "type": "number",
+          "title": "Hue (degrees)",
+          "minimum": 0,
+          "maximum": 360
+        },
+        "saturation": {
+          "type": "number",
+          "title": "Saturation (%)",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  }
+]

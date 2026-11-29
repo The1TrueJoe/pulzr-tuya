@@ -1,0 +1,36 @@
+{
+  "input": {
+    "ip": {
+      "command": "light.status",
+      "params": {},
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      },
+      "results": [
+        {
+          "ok": true,
+          "b64": "AABVqgAAAAEAAAAKAAAAbAAAAADPhiRfgKQ/1YHp+HT4ut4XM54+d+nb8J56sDvcPa5UtK/w5vYZIPMXVixDKZaxB+JdpV7cQdY07iUDDqe51AXo4sXwBOOeU+N//Ab4acRLxA/D4j9WGUzP9qJaw74aeOOAxOHEAACqVQ=="
+        }
+      ]
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "done",
+      "data": {
+        "on": true,
+        "mode": "white",
+        "brightness": 100,
+        "temperature": 50
+      }
+    },
+    "memo": {
+      "numbering": "v2"
+    }
+  }
+}

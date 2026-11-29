@@ -1,0 +1,50 @@
+[
+  {
+    "name": "tuya.signin",
+    "title": "Sign In With Smart Life",
+    "role": "owner",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 300,
+    "params": {
+      "type": "object",
+      "required": [
+        "userCode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "userCode": {
+          "type": "string",
+          "title": "Smart Life User Code",
+          "description": "Smart Life app: Me, Settings, Account and Security, User Code",
+          "secret": true,
+          "pattern": "^[A-Za-z0-9]{4,40}$"
+        }
+      }
+    }
+  },
+  {
+    "name": "switch.on",
+    "title": "Turn On",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  },
+  {
+    "name": "switch.off",
+    "title": "Turn Off",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  },
+  {
+    "name": "plug.status",
+    "title": "Status",
+    "role": "operator",
+    "remote": true,
+    "confirm": false,
+    "expirySeconds": 60
+  }
+]

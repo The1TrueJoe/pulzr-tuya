@@ -1,0 +1,30 @@
+{
+  "input": {
+    "ip": {
+      "command": "tuya.signin",
+      "params": {
+        "userCode": "AbCd1234"
+      },
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      }
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "pending",
+      "intents": [
+        {
+          "op": "cloud.https",
+          "method": "POST",
+          "label": "QR"
+        }
+      ]
+    }
+  }
+}

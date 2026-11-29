@@ -1,0 +1,17 @@
+{
+  "schema": 0,
+  "vendor": "Tuya",
+  "model": "Smart plug (local protocol 3.3)",
+  "transport": "ip",
+  "enroll": "lan",
+  "fields": [],
+  "states": [],
+  "events": [],
+  "libraries": {
+    "tuya": {"repo": "The1TrueJoe/pulzr-tuya", "ref": "v1.0.0"}
+  },
+  "cloud": {
+    "hosts": ["apigw.iotbing.com", "*.iotbing.com", "*.tuyaus.com", "*.tuyaeu.com", "*.tuyacn.com", "*.tuyain.com"]
+  },
+  "setup": "tuya.signin"
+}

@@ -1,0 +1,43 @@
+{
+  "input": {
+    "ip": {
+      "command": "light.colour",
+      "params": {
+        "hue": 120,
+        "saturation": 100
+      },
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      },
+      "memo": {
+        "numbering": "v2"
+      },
+      "results": [
+        {
+          "ok": true,
+          "b64": "AABVqgAAAAEAAAAHAAAADAAAAAClBakUAACqVQ=="
+        },
+        {
+          "ok": true,
+          "b64": "AABVqgAAAAEAAAAKAAAAbAAAAADPhiRfgKQ/1YHp+HT4ut4XM54+d+nb8J56sDvcPa5UtK/w5vYZIPMXVixDKZaxB+IVuGeoSjw7NJ7sK1nZpwY/YU53bnjcPyAIkeyQZ697GfBXU3/D6/mcSALcBYwDlONpfisiAACqVQ=="
+        }
+      ]
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "done",
+      "data": {
+        "on": true,
+        "mode": "colour",
+        "hue": 120,
+        "saturation": 100
+      }
+    }
+  }
+}

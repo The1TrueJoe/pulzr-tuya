@@ -1,0 +1,28 @@
+{
+  "input": {
+    "ip": {
+      "command": "light.colour",
+      "params": {
+        "hue": 120,
+        "saturation": 100
+      },
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      },
+      "memo": {
+        "numbering": "v1"
+      }
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "failed",
+      "reason": "invalid"
+    }
+  }
+}

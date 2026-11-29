@@ -1,0 +1,10 @@
+{
+  "name": "tuya",
+  "modules": {
+    "run": "lib/run.js",
+    "local": "lib/local.js",
+    "smartlife": "lib/smartlife.js",
+    "plug": "lib/plug.js",
+    "light": "lib/light.js"
+  }
+}

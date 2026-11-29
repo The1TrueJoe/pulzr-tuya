@@ -1,0 +1,33 @@
+{
+  "input": {
+    "ip": {
+      "command": "plug.status",
+      "params": {},
+      "device": {
+        "address": "192.168.64.20",
+        "name": "Bench Plug",
+        "credentials": {
+          "username": "bf0123456789abcdefxyzw",
+          "password": "0123456789abcdef"
+        }
+      },
+      "results": [
+        {
+          "ok": true,
+          "b64": "AABVqgAAAAEAAAAKAAAAXAAAAADPhiRfgKQ/1YHp+HT4ut4XM54+d+nb8J56sDvcPa5UtCEl4YRr1Pgk0bLkaMI5kmaMtOxl4VoYkhxzUgNbInOpU/l4eJ0JcflTyR/BqCHLN9MBUFQAAKpV"
+        }
+      ]
+    }
+  },
+  "expect": {
+    "data": {
+      "status": "done",
+      "data": {
+        "on": true,
+        "powerW": 12.3,
+        "voltageV": 230.1,
+        "currentA": 0.54
+      }
+    }
+  }
+}
