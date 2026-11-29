@@ -86,5 +86,6 @@ commit; Pulzr keeps the commit, so a moved tag changes nothing already in use.
 
 ## License
 
-MIT. Tuya and Smart Life are Tuya Inc.'s trademarks; this project is not
-affiliated with Tuya.
+MIT, except `logo.svg`, which is Tuya's own logo, used to name the devices
+this drives. Tuya and Smart Life are Tuya Inc.'s trademarks; this project is
+not affiliated with Tuya.
