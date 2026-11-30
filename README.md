@@ -65,14 +65,16 @@ codec runtime and the gateway, not a change here.
 ## Testing
 
 ```sh
-node tools/examples.js   # writes types/*/examples from made-up keys
-node tools/test.js       # runs them under Node (tools/harness.js)
+node tools/examples.js                 # writes types/*/examples from made-up keys
+pulzr-codec test types/plug tuya=.     # runs them in Pulzr's codec runtime
+pulzr-codec test types/light tuya=.
 ```
 
-`tools/harness.js` stands in for Pulzr's runtime with Node's crypto, so this
-repository can be worked on with Node alone. Pulzr's runtime is the authority:
-`pulzr-codec test types/plug tuya=.` runs the same examples in it, and Pulzr
-runs them again when a listing is imported.
+[`pulzr-codec`](https://github.com/pulzar-net/pulzr-codec/releases) is the
+runtime Pulzr runs codecs in, one binary for Linux, macOS and Windows;
+`tuya=.` takes the library from this checkout instead of the tag `device.json`
+names. CI runs the same, and Pulzr runs the examples again when a listing is
+imported.
 
 Each example is a command and the device's answers to it:
 `{"fn": "encodeDownlink", "input": {"ip": {...}}, "expect": {...}}`, where

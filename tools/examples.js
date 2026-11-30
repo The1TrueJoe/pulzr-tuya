@@ -2,13 +2,13 @@
 // Writes types/*/examples/*.json: each a command and the device's answers to
 // it, as the gateway would hand them back, made here with a made-up local key
 // (never a real device's). Run it after changing what an example says, then
-// tools/test.js.
+// `pulzr-codec test types/<type> tuya=.`.
 
 const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
-const { ROOT } = require('./harness');
+const ROOT = path.resolve(__dirname, '..');
 
 const ID = 'bf0123456789abcdefxyzw', KEY = '0123456789abcdef';
 const LOGIN = { address: '192.168.64.20', name: 'Bench Plug', credentials: { username: ID, password: KEY } };

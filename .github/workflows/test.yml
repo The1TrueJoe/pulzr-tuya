@@ -7,6 +7,8 @@ permissions:
 jobs:
   examples:
     runs-on: ubuntu-latest
+    env:
+      PULZR_CODEC: v0.1.0
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -14,4 +16,10 @@ jobs:
           node-version: 24
       # The examples are generated: a change to them must be committed.
       - run: node tools/examples.js && git diff --exit-code types
-      - run: node tools/test.js
+      - run: curl -fsSL "https://github.com/pulzar-net/pulzr-codec/releases/download/${PULZR_CODEC}/pulzr-codec-${PULZR_CODEC}-x86_64-unknown-linux-gnu.tar.gz" | tar xz -C "${RUNNER_TEMP}"
+      - name: pulzr-codec test, each type
+        run: |
+          set -euo pipefail
+          for t in types/*/; do
+            "${RUNNER_TEMP}/pulzr-codec-${PULZR_CODEC}-x86_64-unknown-linux-gnu/pulzr-codec" test "$t" tuya=.
+          done
