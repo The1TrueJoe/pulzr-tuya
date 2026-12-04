@@ -1,7 +1,7 @@
 {
   "schema": 0,
   "vendor": "Tuya",
-  "model": "Smart plug (local protocol 3.3)",
+  "model": "Smart plug",
   "transport": "ip",
   "enroll": "lan",
   "fields": [],

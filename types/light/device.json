@@ -1,7 +1,7 @@
 {
   "schema": 0,
   "vendor": "Tuya",
-  "model": "Smart light (local protocol 3.3)",
+  "model": "Smart light",
   "transport": "ip",
   "enroll": "lan",
   "fields": [],
